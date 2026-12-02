@@ -186,3 +186,12 @@ body { margin:0; }
 #jan-portfolio[data-direction=academic] .jp-identity { top:45px; }
 #jan-portfolio .jp-section { scroll-margin-top:30px; }
 
+
+/* News: dated one-line updates above Experience, newest first. */
+#jan-portfolio .jp-news { list-style:none; margin:0; padding:0; display:grid; gap:16px; }
+#jan-portfolio .jp-news li { display:grid; grid-template-columns:86px minmax(0,1fr); gap:18px; align-items:baseline; }
+#jan-portfolio .jp-news time { justify-self:start; font:600 12px/1.5 'DM Sans',sans-serif; letter-spacing:.02em; white-space:nowrap; color:var(--jp-accent); background:color-mix(in srgb,var(--jp-accent) 11%,transparent); padding:3px 9px; border-radius:999px; }
+#jan-portfolio .jp-news p { margin:0; font-size:15px; line-height:1.7; }
+@media(max-width:440px) {
+ #jan-portfolio .jp-news li { grid-template-columns:1fr; gap:6px; }
+}

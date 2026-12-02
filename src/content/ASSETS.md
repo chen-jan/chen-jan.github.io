@@ -6,6 +6,9 @@ Experience logos:
 - Roland Berger: official stacked digital wordmark from
   https://www.rolandberger.com/img/assets/RoBe_Logotype_White_Digital.png,
   recolored for the white logo tile.
+- MATS: torch mark (the square on the left of the lockup) taken from the official
+  `MATS Logo.svg` on https://www.matsprogram.org/; the full lockup with the
+  wordmark is too wide to read in the job-logo slot.
 
 Bank logos used in the spring insight programmes row:
 

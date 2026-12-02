@@ -23,6 +23,7 @@ Keep the `{{ research }}` and other `{{ ... }}` placeholders; they pull in share
 | What you want to change | Where |
 | --- | --- |
 | Paper titles, authors, venues, links | `src/content/shared.html`, `BEGIN research` |
+| News items (newest first; date as `<time datetime="YYYY-MM">Mon YYYY</time>`) | same file, `BEGIN news` |
 | Employers, roles, dates, Spring Weeks | same file, `BEGIN experience` |
 | Project descriptions, images, demo link | same file, `BEGIN building` |
 | Scholarship initiative story, totals | same file, `BEGIN scholarships` |
